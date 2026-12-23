@@ -1,0 +1,22 @@
+{
+  "name": "flowforge",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FlowForge \u2014 Design. Connect. Execute. A visual workflow automation studio.",
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js",
+    "build": "node node_modules/vite/bin/vite.js build",
+    "preview": "node node_modules/vite/bin/vite.js preview"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.4.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.1.0"
+  }
+}
