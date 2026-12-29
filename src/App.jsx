@@ -1,3 +1,4 @@
+// flowforge-studio (c) 2026 BALA SRI RAM S. (balasriram807-afk). All rights reserved. https://github.com/balasriram807-afk/flowforge-studio
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   applyNodeChanges,
@@ -15,6 +16,7 @@ import { SettingsModal } from './components/modals/SettingsModal';
 import { HelpModal } from './components/modals/HelpModal';
 import { ToastContainer } from './components/common/ToastContainer';
 import { ConfirmDialog } from './components/common/ConfirmDialog';
+import { OwnershipBar } from './components/common/OwnershipBar';
 
 import { getNodeDefinition } from './data/nodeDefinitions';
 import { createSampleWorkflows } from './data/sampleWorkflows';
@@ -811,6 +813,8 @@ export default function App() {
           onNotify={showToast}
         />
       </div>
+
+      <OwnershipBar />
 
       <WorkflowManagerModal
         open={workflowModalOpen}

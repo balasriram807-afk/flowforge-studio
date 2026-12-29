@@ -119,3 +119,13 @@ flowforge/
 ## Reliability fixes in this build
 - Import validates node types, IDs, positions, configs, connection endpoints, duplicates, and size limits before loading.
 - Save checks LocalStorage write success and displays an error instead of a false success toast.
+
+---
+
+## Ownership
+
+© 2026 **BALA SRI RAM S.** ([balasriram807-afk](https://github.com/balasriram807-afk)). All rights reserved.
+
+This is the original repository. The work may not be copied, redistributed, or submitted as someone else's without written permission. See [LICENSE](LICENSE).
+
+Original site: <https://flowforge-studio-ten.vercel.app>

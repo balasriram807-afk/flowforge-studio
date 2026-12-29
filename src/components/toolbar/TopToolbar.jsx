@@ -1,3 +1,4 @@
+// flowforge-studio (c) 2026 BALA SRI RAM S. (balasriram807-afk). All rights reserved. https://github.com/balasriram807-afk/flowforge-studio
 import {
   Undo2,
   Redo2,

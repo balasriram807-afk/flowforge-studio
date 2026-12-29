@@ -2,6 +2,9 @@
   "name": "flowforge",
   "private": true,
   "version": "1.0.0",
+  "author": "BALA SRI RAM S. (https://github.com/balasriram807-afk)",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "github:balasriram807-afk/flowforge-studio",
   "description": "FlowForge \u2014 Design. Connect. Execute. A visual workflow automation studio.",
   "type": "module",
   "scripts": {

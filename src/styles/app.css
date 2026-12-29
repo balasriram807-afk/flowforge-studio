@@ -1,3 +1,4 @@
+/* flowforge-studio (c) 2026 BALA SRI RAM S. (balasriram807-afk). All rights reserved. https://github.com/balasriram807-afk/flowforge-studio */
 /* ================================================================
    FlowForge Application Stylesheet
    ================================================================ */
@@ -1554,4 +1555,32 @@
   .ff-toolbar-divider {
     display: none;
   }
+}
+
+/* ---------- Ownership strip ---------- */
+.ff-ownership {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 16px;
+  padding: 4px 12px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--text-secondary);
+  background: var(--bg-panel);
+  border-top: 1px solid var(--border-color);
+}
+
+.ff-ownership a {
+  color: inherit;
+}
+
+.ff-ownership-warning {
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #141522;
+  background: #FBBF24;
 }
